@@ -1,0 +1,753 @@
+/* CSS BERANDA */
+
+body {
+    min-width: 320px;
+    max-width: 1500px;
+    margin: 0;
+    margin-top: 10px;
+    position: relative;
+}
+
+/* Background Logo M */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 40%;
+    opacity: 0.05;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* TOP BAR */
+.logout-button {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.top-bar {
+    display: flex;
+    position: fixed;
+    z-index: 1000;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000000;
+    color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    height: 80px;
+    width: 100%;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.nav-button {
+    display: flex;
+    justify-content: center;
+    margin-right: 40px;
+    gap: 70px;
+}
+
+.notifications {
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.2s;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    right: -27%;
+    align-items: center;
+    justify-content: center;
+}
+
+.notification-icon {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.2s;
+}
+
+.notifications:hover {
+    transform: scale(1.2);
+}
+
+.notification-count {
+    position: absolute;
+    top: -5px;
+    right: -7px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    min-width: 7px;
+    height: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-content {
+    width: 30px;
+    height: 30px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.image-content:hover {
+    transform: scale(1.2);
+}
+
+.logo-container {
+    display: flex;
+    color: white;
+    align-items: center;
+}
+
+.logo {
+    width: 110px;
+    height: 60px;
+    margin-right: 10px;
+}
+
+.logo-text h1,
+.logo-text h2 {
+    margin: 0px;
+    line-height: 0.9;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    color: #ffffff;
+    margin-bottom: 3px;
+    margin-right: 5px;
+    margin-left: -11px;
+    text-align: start;
+}
+
+.logo-text h1 {
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.logo-text h2 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 1px;
+}
+
+.logout-button {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.logout-button:hover {
+    background-color: #d32f2f;
+}
+
+/* MAIN BERANDA */
+
+.kembali-kd {
+        position: static;
+        position: absolute;
+        top: -50px;
+        left: 17px;
+        font-size: 20px;
+        text-align: left;
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        text-decoration: underline;
+    }
+
+.container-beranda {
+    display: flex;
+    align-items: center;
+}
+
+.logosimina {
+    width: 600px;
+    height: auto;
+    margin-right: 20px;
+    margin-top: 70px;
+    filter: blur(5px);
+    opacity: 40%;
+    position: relative;
+}
+
+.main-text {
+    flex: 1;
+    margin-bottom: 500px;
+    margin-left: 40px;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    position: absolute;
+}
+
+.container-box {
+    color: #000000;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    width: 700px;
+    height: 500px;
+    border-radius: 10px;
+    margin-right: auto;
+    position: relative;
+    left: 40px;
+    top: 55px;
+}
+
+.box-kecamatan {
+    background-color: #F2F2F2;
+    width: 147px;
+    height: 147px;
+    margin: 20px;
+    position: absolute;
+    left: 40px;
+    top: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.home-png {
+    width: 90px;
+    height: 90px;
+    position: relative;
+    top: 20px;
+    left: 28px;
+}
+
+.box-desa {
+    background-color: #F2F2F2;
+    width: 147px;
+    height: 147px;
+    margin: 20px;
+    position: absolute;
+    left: 250px;
+    top: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.desa-png {
+    width: 80px;
+    height: 80px;
+    position: relative;
+    top: 20px;
+    left: 32px;
+}
+
+.box-petunjuk {
+    background-color: #F2F2F2;
+    width: 147px;
+    height: 147px;
+    margin: 20px;
+    position: absolute;
+    left: 250px;
+    top: 250px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.petunjuk-png {
+    width: 80px;
+    height: 80px;
+    position: relative;
+    top: 20px;
+    left: 32px;
+}
+
+.box-opd {
+    background-color: #F2F2F2;
+    width: 147px;
+    height: 147px;
+    margin: 20px;
+    position: absolute;
+    left: 40px;
+    top: 250px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.opd-png {
+    width: 80px;
+    height: 80px;
+    position: relative;
+    top: 20px;
+    left: 32px;
+}
+
+.text-desa,
+.text-opd,
+.text-petunjuk {
+    font-size: 60%;
+    margin: 20px;
+    text-align: center;
+}
+
+.text-kecamatan {
+    font-size: 60%;
+    margin: 10px;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.box-kecamatan:hover,
+.box-desa:hover,
+.box-opd:hover,
+.box-petunjuk:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* TUTUP CSS BERANDA */
+
+/* CSS KECAMATAN */
+
+.logosiminakecamatan {
+    width: 40%;
+    height: 700px;
+    margin-top: 15px;
+    filter: blur(5px);
+    opacity: 20%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    left: 475px;
+}
+
+.kembali-kecamatan {
+    text-decoration: underline;
+    font-family: "Inter", sans-serif;
+    color: #000;
+    font-size: 20px;
+    font-weight: 600;
+    background: none;
+    cursor: pointer;
+    position: absolute;
+    left: 17px;
+}
+
+.kembali-desa {
+    text-decoration: underline;
+    font-family: "Inter", sans-serif;
+    color: #000;
+    font-size: 20px;
+    font-weight: 600;
+    background: none;
+    cursor: pointer;
+    position: absolute;
+    left: 17px;
+    top: 60px;
+}
+
+.containerkd .kembali-kecamatan {
+    text-decoration: underline;
+    font-family: "Inter", sans-serif;
+    color: #000;
+    font-size: 20px;
+    font-weight: 600;
+    background: none;
+    cursor: pointer;
+    position: absolute;
+    left: 17px;
+    margin-top: 0px;
+}
+
+.center-kecamatan {
+    position: absolute;
+    bottom: 635px;
+    left: 35%;
+    font-size: 50px;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+}
+
+.center-desa {
+    position: absolute;
+    bottom: 635px;
+    left: 40%;
+    font-size: 50px;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+}
+
+.center-opd {
+    position: absolute;
+    bottom: 635px;
+    left: 40%;
+    font-size: 50px;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+}
+
+.center-petunjuk {
+    position: absolute;
+    bottom: 635px;
+    left: 40%;
+    font-size: 50px;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+}
+
+/* CSS CARD KECAMATAN */
+
+.container {
+    max-width: 1400px;
+    margin: 20px 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.containerkd {
+    max-width: 1400px;
+    margin: 120px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.title {
+    font-size: 50px;
+    font-family: "Inter", sans-serif;
+    margin-top: 50px;
+    color: #000000;
+}
+
+.kecamatan-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 30px;
+    justify-content: center;
+    padding: 20px;
+    margin-bottom: 30px;
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 140px;
+    height: 150px;
+    background-color: #F2F2F2;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-decoration: none;
+    color: #333;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+    padding: 10px;
+    position: static;
+    margin: 0 auto;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #e0e0e0;
+}
+
+.card-logo {
+    width: 100;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.card-title {
+    font-size: 12px;
+    font-family: "Inter", sans-serif;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    padding: 0 5px;
+    line-height: 1.3;
+}
+
+.no-data {
+    text-align: center;
+    color: #666;
+    font-size: 1.1em;
+}
+
+.kembali-kecamatan a {
+    text-decoration: none;
+    font-size: 1em;
+}
+
+.kembali-kecamatan a:hover {
+    text-decoration: underline;
+}
+
+/* ===== RESPONSIVE STYLES ===== */
+
+
+/* Large smartphones and small tablets (600px - 768px) */
+@media only screen and (max-width: 768px) {
+    body {
+        margin-top: 0;
+        padding: 0;
+    }
+
+    .top-bar {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .nav-button {
+        margin-right: 0;
+        gap: 30px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .logo-container {
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+
+    .logo {
+        width: 90px;
+        height: 50px;
+    }
+
+    .logo-text h1 {
+        font-size: 35px;
+        margin-left: 0;
+    }
+
+    .logo-text h2 {
+        font-size: 10px;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .logout-button {
+        padding: 8px 16px;
+        font-size: 14px;
+        width: auto;
+        margin: 0 auto;
+    }
+
+    .image-content{
+        margin-left: 300px;
+    }
+
+    /* Main content responsive */
+    .container-beranda {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 120px;
+        padding: 20px;
+        height: auto;
+    }
+
+    .logosimina {
+       display: none;
+    }
+
+    .main-text {
+        display: none;
+    }
+
+    .container-box {
+        width: 100%;
+        height: 100%;
+        position: static;
+        display: grid;
+        gap: 20px;
+        padding: 20px;
+        margin: 0;
+    }
+
+    .box-kecamatan,
+    .box-desa,
+    .box-petunjuk,
+    .box-opd {
+        position: static;
+        width: 100%;
+        height: 140px;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 15px;
+        box-sizing: border-box;
+        z-index: 1001;
+    }
+
+
+    .home-png,
+    .desa-png,
+    .petunjuk-png,
+    .opd-png {
+        width: 70px;
+        height: 70px;
+        position: static;
+        margin-bottom: 10px;
+    }
+
+    .text-desa,
+    .text-opd,
+    .text-petunjuk,
+    .text-kecamatan {
+        font-size: 14px;
+        margin: 0;
+        text-align: center;
+    }
+
+    /* Card grid responsive */
+    .kecamatan-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 15px;
+        padding: 0 15px;
+        margin-left: -10px;
+        margin-top: 50px;
+    }
+
+    .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 140px;
+    height: 150px;
+    background-color: #F2F2F2;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-decoration: none;
+    color: #333;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+    padding: 10px;
+    position: static;
+    margin: 0 auto;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        background-color: #e0e0e0;
+    }
+
+    .card-logo {
+        width: 100px;
+        height: 100px;
+        object-fit: contain;
+        margin-bottom: 10px;
+    }
+
+    .card-title {
+        font-size: 12px;
+        font-family: "Inter", sans-serif;
+        font-weight: bold;
+        color: #333;
+        text-align: center;
+        padding: 0 5px;
+        line-height: 1.3;
+    }
+
+
+    /* Center titles */
+    .center-kecamatan,
+    .center-desa,
+    .center-opd,
+    .center-petunjuk {
+        position: static;
+        font-size: 32px;
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .title {
+        font-size: 32px;
+    }
+
+    .kembali-kecamatan {
+        position: static;
+        margin: 0px 0;
+        position: absolute;
+        top: 150px;
+        left: 17px;
+        font-size: 20px;
+        text-align: left;
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        text-decoration: underline;
+    }
+
+    .kembali-desa {
+        position: static;
+        margin: 0px 0;
+        position: absolute;
+        top: 135px;
+        left: 17px;
+        font-size: 20px;
+        text-align: left;
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        text-decoration: underline;
+    }
+
+
+    .kembali-kd {
+        position: static;
+        margin-right: -10px;
+        font-size: 20px;
+        text-align: left;
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        text-decoration: underline;
+    }
+
+    .containerkd {
+        margin: 20px auto;
+        padding: 15px;
+        margin-top: 120px;
+    }
+
+    .container{
+        margin: 60px 20px;
+    }
+}

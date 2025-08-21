@@ -1,0 +1,13 @@
+2025-05-19 21:19:36 - Notifikasi berhasil: Dokumen baru 'a' telah diunggah oleh Operator Kecamatan untuk kecamatan TONDANO SELATAN.
+2025-05-19 21:23:59 - Notifikasi berhasil: Dokumen baru 'a' telah diunggah oleh Operator OPD untuk kantor DINAS PERHUBUNGAN.
+2025-05-19 21:28:51 - Notifikasi berhasil: Dokumen baru 'a' telah diunggah oleh Operator Desa untuk desa Koya.
+2025-05-20 09:47:56 - Notifikasi berhasil: Dokumen baru 'Dokumen Tondano Utara' telah diunggah oleh Operator Kecamatan untuk kecamatan TONDANO UTARA.
+2025-06-08 14:26:37 - Notifikasi berhasil: Dokumen baru 'tes' telah diunggah oleh Operator Kecamatan untuk kecamatan TONDANO BARAT.
+2025-06-08 14:50:58 - Notifikasi berhasil: Dokumen baru '123123' telah diunggah oleh Operator Kecamatan untuk kecamatan TONDANO BARAT.
+2025-06-16 14:08:39 - Notifikasi berhasil: Dokumen baru 'OPERATOR OPD' telah diunggah oleh Operator OPD untuk kantor DINAS PERHUBUNGAN.
+2025-06-24 15:37:12 - Notifikasi berhasil: Dokumen baru 'contoh' telah diunggah oleh Operator Kecamatan untuk kecamatan TONDANO UTARA.
+2025-06-25 04:52:56 - Notifikasi berhasil: Dokumen baru 'CONTOH' telah diunggah oleh Operator OPD untuk kantor DINAS PERHUBUNGAN.
+2025-07-23 13:41:00 - Notifikasi berhasil: Dokumen baru '123' telah diunggah oleh Operator Kecamatan untuk kecamatan TONDANO SELATAN dan menunggu persetujuan.
+2025-07-23 13:41:20 - Notifikasi berhasil: Dokumen baru '111' telah diunggah oleh Operator Kecamatan untuk kecamatan TONDANO SELATAN dan menunggu persetujuan.
+2025-07-23 16:04:59 - Notifikasi berhasil: Dokumen baru 'gugugaga' telah diunggah oleh Operator Kecamatan untuk kecamatan TONDANO SELATAN dan menunggu persetujuan.
+2025-08-07 02:20:19 - Notifikasi berhasil: Dokumen baru 'testttt' telah diunggah oleh Operator Desa untuk desa Koya.

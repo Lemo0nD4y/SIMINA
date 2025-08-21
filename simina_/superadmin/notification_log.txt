@@ -1,0 +1,10 @@
+2025-05-19 21:02:34 - Notifikasi berhasil: Dokumen baru 'mgkll' telah diunggah di kecamatan TONDANO BARAT.
+2025-05-19 21:03:16 - Notifikasi berhasil: Dokumen baru 'jkf' telah diunggah oleh Super Admin untuk kantor DINAS PERHUBUNGAN.
+2025-05-19 21:03:57 - Notifikasi berhasil: Dokumen baru 'i' telah diunggah di kecamatan TONDANO BARAT.
+2025-05-19 21:18:55 - Notifikasi berhasil: Dokumen baru 'n' telah diunggah oleh Super Admin untuk kecamatan TONDANO BARAT.
+2025-06-03 05:45:45 - Notifikasi berhasil: Dokumen baru 'word' telah diunggah oleh Super Admin untuk kecamatan TONDANO BARAT.
+2025-06-24 16:45:50 - Notifikasi berhasil: Dokumen baru 'pdf' telah diunggah oleh Super Admin untuk kecamatan TONDANO BARAT.
+2025-07-23 13:44:17 - Notifikasi berhasil: Dokumen Anda '123' telah disetujui oleh Super Admin.
+2025-07-23 15:53:46 - Notifikasi berhasil: Dokumen Anda '111' telah ditolak oleh Super Admin. Alasan: tidak sesuai
+2025-07-23 16:05:36 - Notifikasi berhasil: Dokumen Anda 'gugugaga' telah ditolak oleh Super Admin. Alasan: tidak baik
+2025-08-07 02:19:38 - Notifikasi berhasil: Dokumen baru 'testttttt' telah diunggah oleh Super Admin untuk kecamatan TONDANO BARAT.

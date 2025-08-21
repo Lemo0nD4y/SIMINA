@@ -1,0 +1,294 @@
+*{
+    font-family: "Inter", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    position: absolute;
+    width: 700px;
+    top: 100px;
+    left: 250px;
+}
+
+.container img{
+    width: 80%;
+    display: block;
+    opacity: 20%;
+}
+
+.bg-image{
+    background-image: url(bg.jpg);
+    background-position: center;
+    position:absolute;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+}
+
+.text-overlay {
+    position: absolute;
+    top: 50%;  /* Posisi vertikal */
+    left: 250px; /* Posisi horizontal */
+    transform: translate(-50%, -50%); /* Pusatkan teks */
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Inter, sans;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    z-index: 1; /* Pastikan teks di depan */
+  }
+
+.containerlogin{
+    background-color: #252525f2;
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+    -webkit-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+    -moz-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 500px;
+    height: 570px;
+    border-radius: 10px;
+}
+
+.login-box{
+    position: absolute;
+    top: 250px;
+    width: 80%;
+    height: 35%;
+    left: 30px;
+}
+
+::placeholder{
+    color: white;
+    opacity: 80%;
+    font-size: 15px;
+    position: absolute;
+    left: 10px;
+}
+
+
+
+.input-group1{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    top: 50px;
+}
+
+.input-group1 input{
+    padding-left: 10px;
+    color: white;
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    top: -100px;
+    left: 30px;
+    width: 370px;
+    height: 60px;
+    border: 0;
+    border-radius: 4px;
+    background-color:rgb(92, 92, 92) ;
+}
+
+.input-group2{
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    top: 50px;
+}
+
+.input-group2 input{
+    padding-left: 10px;
+    color: white;
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    top: -20px;
+    left: 30px;
+    width: 370px;
+    height: 60px;
+    border: 0;
+    border-radius: 4px;
+    background-color:rgb(92, 92, 92) ;
+}
+
+#login-error-popup {
+    position: absolute;
+    color: red;
+    font-weight: bold;
+    font-size: 14px;
+    padding-left: 10px;
+    text-align: left;
+    top: calc(100% + 5px);
+    left: 30px;
+    width: 370px;
+    z-index: 1000;
+    background: transparent;
+}
+
+.login-button {
+    position: relative;
+    z-index: 1;
+}
+
+.login-button,
+.tamu {
+    position: absolute;
+    display: absolute; 
+    top: 140px;
+    left: 30px;
+    width: 383px;
+    height: 40px;
+    /* padding: 10px 20px; Padding untuk memberi ruang */
+    font-size: 16px; /* Ukuran font */
+    color: white; /* Warna teks */
+    background-color: #28a745; /* Warna latar belakang */
+    border: none; /* Menghilangkan garis batas */
+    border-radius: 4px; /* Sudut melengkung */
+    cursor: pointer; /* Cursor pointer saat dihover */
+    text-align: center; /* Rata tengah teks */
+
+}
+
+.login-button:hover{
+    background-color: #218838;
+}
+
+.tamu{
+    background-color: grey;    
+    text-align: center;
+}
+
+.tamu:hover{
+    background-color: rgb(91, 91, 91);
+}
+
+.login-button{
+    top: 90px;
+    margin-bottom:10px;
+}
+
+
+
+.logo-container{
+    /* background-color: aqua; */
+    position:absolute;
+    width: 100%;
+    height: 30%;
+}
+
+.logo{
+    position: absolute;
+    width: 25%;
+    height: 40%;
+    top: 63px;
+    left: 45px;
+}
+
+.logo-text {
+    color: aliceblue; /* Warna teks */
+    display: absolute; /* Menggunakan flexbox untuk menyusun elemen */
+    flex-direction: column; /* Menyusun elemen secara vertikal */
+    align-items: flex-start; /* Menyelaraskan elemen ke kiri */
+    gap: 10px; /* Jarak antara teks SIMINA dan subjudul */
+    position: relative; /* Jika perlu posisi relatif */
+    font-size: 60%; /* Ukuran font umum */
+    left: 170px; /* Posisi horizontal dari logo */
+    top: 58px; /* Posisi vertikal dari logo */
+}
+
+.logo-text h1, .logo-text h2{
+    margin:0px;
+    line-height:1;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    
+}
+
+.logo-text h1 {
+    margin: 0; /* Menghilangkan margin default */
+    line-height: 1; /* Menyusun teks tanpa spasi tambahan */
+    font-size: 65px; /* Ukuran font besar */
+    font-weight: 700; /* Tebal font */
+    font-optical-sizing: auto; /* Pengaturan otomatis ukuran font */
+    font-style: normal; /* Gaya font normal */
+}
+
+/* Styling untuk teks "SISTEM INFORMASI MINAHASA SATU DATA" */
+.logo-text h2 {
+    position: absolute;
+    left: 4px;
+    top: 60px;
+    margin: 0; /* Menghilangkan margin default */
+    line-height: 1; /* Menyusun teks tanpa spasi tambahan */
+    font-size: 12px; /* Ukuran font kecil */
+    font-weight: 700; /* Tebal font */
+    text-transform: uppercase; /* Huruf kapital semua */
+}
+
+
+@media (max-width: 768px) {
+            body {
+                margin-top: 0;
+                padding: 0;
+            }
+
+            .containerlogin {
+                padding: 15px;
+                min-height: 100vh;
+            }
+
+            .logo-container {
+                margin-bottom: 30px;
+            }
+
+            .logo {
+                width: 120px;
+                height: 70px;
+            }
+
+            .logo-text h1 {
+                font-size: 65px;
+            }
+
+            .logo-text h2 {
+                font-size: 12px;
+                margin-top: 2px;
+            }
+
+            .login-box {
+                padding: 30px;
+                margin-right: 20px;
+                max-width: 1200px;
+            }
+
+            .input-group1 input,
+            .input-group2 input {
+                font-size: 14px;
+                padding: 8px;
+                margin-left: -17px;
+            }
+            
+            .input-group2{
+                margin-top: -20px;
+            }
+
+            .login-button,
+            .tamu {
+                font-size: 14px;
+                padding: 8px;
+                margin-left: 15px;
+            }
+
+            #login-error-popup {
+                position: static;
+                width: 100%;
+                left: 0;
+                padding: 5px 0;
+                font-size: 12px;
+            }
+        }

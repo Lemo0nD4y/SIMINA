@@ -1,0 +1,56 @@
+<?php
+session_start();
+include "koneksi.php";
+
+ // Hapus atau komentari setelah debug
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DATA KECAMATAN</title>
+    <link rel="stylesheet" href="css/SIMINA.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <?php include "header.php"; ?>
+
+    <div class="container">
+        <div class="kembali-kecamatan">
+            <a href="SIMINA.php"style="text-decoration: underline">Kembali</a>
+        </div>
+        <h1 class="title">DATA KECAMATAN</h1>
+        <div class="kecamatan-grid">
+            <?php
+            // Query untuk mengambil data kecamatan
+            $query = "SELECT id_kecamatan, nama_kecamatan FROM kecamatan";
+            $result = $conn->query($query);
+
+            // Periksa apakah ada data
+            if ($result->num_rows > 0) {
+                while ($row = $result->fetch_assoc()) {
+                    $link = "isikecamatan_tamu.php?id=" . htmlspecialchars($row['id_kecamatan']);
+                    echo '<a href="' . $link . '" class="card" onclick="console.log(\'Navigating to: ' . $link . '\');">';
+                    echo '<img src="image/logo minahasa 4k.png" alt="Logo Kecamatan" class="card-logo">';
+                    echo '<span class="card-title">' . htmlspecialchars($row['nama_kecamatan']) . '</span>';
+                    echo '</a>';
+                }
+            } else {
+                echo '<p class="no-data">Tidak ada data kecamatan.</p>';
+            }
+
+            // Tutup koneksi
+            $conn->close();
+            ?>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

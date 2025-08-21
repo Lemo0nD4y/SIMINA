@@ -1,0 +1,222 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* Prevents page-level scrolling */
+    font-family: 'Inter', sans-serif;
+}
+
+/* Konten Utama */
+.container_utama {
+    max-width: 1200px;
+    width: 95%;
+    margin: auto;
+    background-color: #fff;
+    padding: 20px;
+    margin-top: 80px; /* Memberi ruang untuk Navbar */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    height: calc(100vh - 120px); /* Fixed height to contain content */
+    overflow-y: auto; /* Vertical scroll only */
+    overflow-x: hidden; /* Prevent horizontal scroll */
+    display: flex;
+    flex-direction: column;
+}
+
+.container1{
+    height: 50px;
+    display: flex;
+    margin-top: -10px;
+    justify-content: space-between;
+}
+
+.kembali{
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 20px;
+    text-decoration: underline;
+    width: fit-content;
+    display: flex;
+    align-items: center;
+}
+
+.kembali a{
+    color: #000000;
+    align-items: flex-end;
+    justify-content: center;
+
+}
+
+.container2{
+    /* background-color: rgb(0, 21, 255); */
+    display: flex;
+    width: auto;
+    margin-left: 0;
+    /* Old justify-content removed */
+    /* justify-content: space-between; */
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+}
+
+.container2 h1 {
+    flex-grow: 1;
+    margin: 0;
+}
+
+.tambah{
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 20px;
+    width: 90px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2cb72c;
+    margin-top: 0; /* Changed from 30px to 0 */
+    margin-right: 25px;
+    border-radius: 4px;
+    margin-left: 40px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+.search-bar-container {
+    width: 250px;
+    background-color:#269d26;
+    display: flex;
+    align-items: end;
+}
+
+.searchbar{
+    width: 200px;
+    height: 33px;
+    display: flex;
+    background-color: #ddd;
+    align-items: start;
+    margin-right: 25px;
+    margin-bottom: 5px;
+    padding-left: 8px;
+    font-size: 16px;
+    border-radius: 4px;
+    border: none;
+    font-family: 'Inter', sans-serif;
+}
+
+input[type="searchbar"],
+input[placeholder="Cari kecamatan..."] {
+    font-family: "Inter", sans-serif; /* Gunakan font yang sama dengan navbar */
+    font-weight: 400;
+}
+
+
+
+.tambah a{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: medium;
+}
+
+.tambah:hover{
+    background-color: #269d26;
+}
+
+
+h1 {
+    text-align: start;
+    margin-bottom: 4px;
+    font-size: 35px;
+    color: #cc3838;
+}
+
+/* Kontainer Tabel */
+.table-container {
+    overflow-y: auto; /* Vertical scroll for table only */
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+    flex: 1; /* Take remaining space in container */
+    max-width: 100%; /* Ensure table fits in container */
+    padding-right: 10px; /* Add padding to prevent content cut-off */
+    box-sizing: content-box; /* Ensure padding does not reduce container width */
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    table-layout: fixed; /* Prevents table from exceeding container width */
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border: 1px solid #ddd;
+    word-wrap: break-word; 
+    overflow: hidden; /* Hide overflow text */
+}
+
+thead {
+    background-color: #000000;
+    color: #fff;
+    position: sticky; /* Keep header fixed when scrolling */
+    top: 0; /* Stick to top */
+    z-index: 1; /* Ensure header is above content */
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+td {
+    color: #555;
+}
+
+/* Styling untuk baris tabel */
+tbody tr {
+    height: 40px; /* Mengurangi tinggi baris */
+}
+
+/* Styling khusus untuk kolom edit */
+td.edit {
+    width: 40px;
+    text-align: center;
+    padding: 5px !important; /* Override padding default */
+}
+
+/* Styling untuk ikon edit */
+td.edit img {
+    width: 18px;
+    height: 18px;
+    vertical-align: middle;
+    transition: transform 0.2s ease;
+}
+
+td.edit img:hover {
+    transform: scale(1.2); /* Efek hover pada ikon */
+}
+
+
+
+/* Membuat kolom Edit lebih kurus */
+table th:last-child {
+    width: 40px !important; /* Lebar kolom pada header */
+}
+
+table td:last-child {
+    width: 40px !important; /* Lebar kolom pada baris */
+    max-width: 40px;
+    padding: 5px 0 !important;
+    text-align: center;
+}
+
+/* Memastikan ikon tetap terlihat baik dalam kolom sempit */
+table td:last-child img {
+    width: 18px;
+    height: 18px;
+    display: inline-block;
+    vertical-align: middle;
+}

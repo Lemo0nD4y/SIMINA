@@ -1,0 +1,172 @@
+/* TOP BAR */
+.top-bar {
+    left: 0;
+    top: 0;
+    display: flex;
+    justify-content: space-between; /* Seimbangkan elemen horizontal */
+    align-items: center; /* Sentralisasi vertikal */
+    background-color: #000000; /* Warna latar belakang navbar */
+    color: white;
+    padding: 10px 20px;
+    height: 60px; /* Tinggi navbar */
+    width: 100%; /* Lebar penuh */
+    position: fixed; /* Tetap di atas layar */
+    z-index: 1000; /* Pastikan navbar berada di atas elemen lain */
+
+}
+
+/* Logo */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: -1px;
+    /* border: 5px solid #c00202; */
+    justify-content: flex-start;
+}
+
+.logo {
+    width: 110px;
+    height: 60px;
+    margin-right: 5px;
+    margin-top: 5px;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    margin-left: 10px;
+}
+
+.logo-text h1,
+.logo-text h2 {
+    margin: 0;
+    line-height: 0.9;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    text-align: start;
+    font-weight: 600;
+    font-style: normal;
+    color: white;
+    margin-bottom: 3px;
+    margin-right: 5px;
+    margin-left: -11px;
+}
+
+.logo-text h1 {
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.logo-text h2 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 1px;
+}
+
+/* Nav Button Group - Container untuk tombol-tombol di kanan */
+.nav-button {
+    display: flex;
+    /* border: 5px solid #c00202; */
+    align-items: center;
+    justify-content: center;
+    margin-right: 40px;
+    gap: 35px; /* Spacing antar tombol */
+}
+
+
+
+/* Notifikasi */
+.notifications {
+    cursor: pointer;
+    transition: transform 0.2s;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    position: relative;
+    margin-top: 3px; 
+}
+
+.notification-icon {
+    width: 35px;
+    height: 35px;
+    transition: transform 0.2s;
+}
+
+.notification-icon:hover {
+    transform: scale(1.2);
+}
+
+.notification-count {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    min-width: 7px;
+    height: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Profil Pengguna */
+.user-profile {
+    position: relative; /* Agar pop-up dapat diposisikan relatif terhadap ini */
+    cursor: pointer;
+}
+
+.profile-icon {
+    width: 35px;
+    height: 35px;
+    transition: transform 0.2s;
+  
+}
+
+.profile-icon:hover {
+    transform: scale(1.2);
+}
+
+/* Pop-up Profil */
+.profile-popup {
+    display: none; /*Defaultnya tersembunyi*/
+    position: absolute;
+    top: 45px; /* Jarak dari ikon profil */
+    right: -85px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    z-index: 1001; /* Pastikan pop-up berada di atas elemen lain */
+    font-family: "Inter", Sans-Serif;
+    width: 200px;
+}
+
+.profile-popup-content {
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    color: #333;
+}
+
+.profile-popup-content p {
+    margin: 5px 0;
+}
+
+/* Logout */
+.logout-icon {
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    margin-bottom: 0px;
+}
+
+.logout-icon:hover {
+    transform: scale(1.2);
+}

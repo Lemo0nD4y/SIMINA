@@ -1,0 +1,402 @@
+/* Styling Umum */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+
+h2 {
+    text-align: center;
+    color: #cc3838;
+    margin-bottom: 20px;
+}
+
+/* Grup Formulir */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.form-group input,
+.form-group select {
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Override browser default red color for invalid inputs */
+.form-group input:invalid {
+    border-color: #ccc;
+    color: #000;
+}
+
+.form-group input:focus:invalid,
+.form-group input:hover:invalid {
+    border-color: #ccc;
+    color: #000;
+}
+
+/* Grup Tombol */
+.button-group {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.sub,
+.batal {
+    padding: 8px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+
+
+.sub {
+    background-color: #28a745;
+    color: white;
+    font-size: 16px;
+}
+
+.sub:hover {
+    background-color: #196f2d;
+}
+
+.batal {
+    color: #007bff;
+    border: 1px solid #007bff;
+    border-radius: 4px;
+    padding: 8px 15px;
+    text-align: center;
+    margin-left: 0;
+}
+
+.batal:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.hapus{
+    color: #ffffff;
+    background-color: #cc3838;
+    border: 1px solid #cc3838;
+    border-radius: 4px;
+    padding: 8px 15px;
+    text-align: center;
+}
+
+.hapus:hover{
+    background-color: #772222;
+    border: 1px solid #772222;
+}
+
+/* Pesan Error */
+.errormsg {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.form-container-admin {
+    max-width: 600px;
+    height: 500px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-container-admin {
+    margin-top: 170px; /* Menambahkan ruang di atas kontainer */
+}
+
+.form-container-desa{
+    max-width: 600px;
+    height: 290px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-container-desa {
+    margin-top: 250px; /* Menambahkan ruang di atas kontainer */
+}
+
+.form-container-kecamatan {
+    max-width: 600px;
+    height: 200px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-container-kecamatan {
+    margin-top: 280px; /* Menambahkan ruang di atas kontainer */
+}
+
+.form-container-opd {
+    max-width: 600px;
+    height: 290px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-container-opd {
+    margin-top: 250px; /* Menambahkan ruang di atas kontainer */
+}
+
+.form-tambah-admin {
+    max-width: 600px;
+    margin: 90px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-tambah-admin {
+    margin-top: 115px; /* Menambahkan ruang di atas kontainer */
+
+}
+
+.button-group-admin {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-top: 100px;
+}
+
+.sub-admin,
+.batal-admin {
+    padding: 8px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+
+
+.sub-admin {
+    background-color: #28a745;
+    color: white;
+}
+
+.sub-admin:hover {
+    background-color: #196f2d;
+}
+
+.batal-admin {
+    color: #007bff;
+    border: 1px solid #007bff;
+    border-radius: 4px;
+    padding: 8px 15px;
+    text-align: center;
+    margin-left: 0;
+}
+
+.batal-admin:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.button-group-opd {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.sub-opd,
+.batal-opd {
+    padding: 8px 15px;
+    font-size: 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+
+
+.sub-opd {
+    background-color: #28a745;
+    color: white;
+}
+
+.sub-opd:hover {
+    background-color: #196f2d;
+}
+
+.batal-opd {
+    color: #007bff;
+    border: 1px solid #007bff;
+    border-radius: 4px;
+    padding: 8px 15px;
+    text-align: center;
+    margin-left: 0;
+}
+
+.batal-opd:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.hapus-opd{
+    color: #ffffff;
+    background-color: #cc3838;
+    border: 1px solid #cc3838;
+    border-radius: 4px;
+    padding: 8px 15px;
+    text-align: center;
+}
+
+.hapus-opd:hover{
+    background-color: #772222;
+    border: 1px solid #772222;
+}
+
+
+.form-tambah-opd {
+    max-width: 600px;
+    height: 305px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-tambah-opd {
+    margin-top: 250px; /* Menambahkan ruang di atas kontainer */
+}
+
+.form-tambah-desa {
+    max-width: 600px;
+    height: 305px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-tambah-desa {
+    margin-top: 250px; /* Menambahkan ruang di atas kontainer */
+}
+
+.form-tambah-kecamatan {
+    max-width: 600px;
+    height: 205px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-tambah-kecamatan {
+    margin-top: 270px; /* Menambahkan ruang di atas kontainer */
+}
+
+
+
+.modal {
+        display: none; /* Disembunyikan secara default */
+        position: fixed; /* Tetap di tempat */
+        z-index: 1000; /* Agar berada di atas elemen lain */
+        left: 0;
+        top: 0; /* Ubah dari 10% menjadi 0 untuk menghilangkan gap */
+        width: 100%; /* Lebar penuh */
+        height: 100%; /* Tinggi penuh */
+        overflow: auto; /* Aktifkan scroll jika perlu */
+        background-color: rgba(0,0,0,0.5); /* Latar belakang hitam transparan */
+    }
+    
+.modal-content {
+        background-color: #fefefe;
+        margin: 10% auto; /* Jarak dari atas 10% dan rata tengah horizontal */
+        padding: 20px;
+        border: 1px solid #888;
+        width: 400px; /* Lebar modal */
+        border-radius: 8px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin: 20% auto;
+    }
+    
+.modal-content p {
+        font-size: 16px;
+        margin-bottom: 20px;
+        color: #333;
+    }
+    
+.modal-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+    
+.confirm-btn {
+        background-color: #d9534f;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: background-color 0.3s ease;
+    }
+    
+.confirm-btn:hover {
+        background-color: #c9302c;
+    }
+    
+.cancel-btn {
+        background-color: #6c757d;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: background-color 0.3s ease;
+    }
+    
+.cancel-btn:hover {
+        background-color: #5a6268;
+    }
+    
+    

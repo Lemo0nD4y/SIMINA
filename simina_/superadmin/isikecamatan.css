@@ -1,0 +1,261 @@
+* {
+    font-family: "Inter", sans-serif;
+}
+
+.isi-container {
+    max-width: 1440px;
+    margin: 80px auto 20px;
+    padding: 20px;
+    width: 100%;
+}
+
+.document-section, .upload-section {
+    margin-top: 60px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.document-section h3{
+    font-size: 24px;
+}
+
+.document-item {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.document-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    cursor: pointer;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+}
+
+.document-header:hover {
+    background-color: #f0f0f0;
+}
+
+.document-name {
+    font-weight: bold;
+    color: #007BFF;
+}
+
+.document-date {
+    font-size: 0.8em;
+    color: #666;
+}
+
+.document-details {
+    position: relative;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-top: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.description-box {
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    min-height: 50px;
+    width: 100%;
+    box-sizing: border-box;
+    word-wrap: break-word; /* Memastikan teks panjang tidak menyebabkan overflow */
+}
+
+.view-btn, .download-btn {
+    padding: 5px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: white;
+    font-size: 0.9em;
+}
+
+.view-btn {
+    background-color: #007BFF;
+}
+
+.view-btn:hover {
+    background-color: #0056b3;
+}
+
+.download-btn {
+    background-color: #28a745;
+}
+
+.download-btn:hover {
+    background-color: #218838;
+}
+
+.edit-form, .delete-form {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.edit-form input[type="text"] {
+    padding: 5px;
+    margin-right: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.tambah-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #4CAF50;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: medium;
+    width: 90px;
+    height: 35px;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    cursor: pointer;
+    position: absolute;
+    top: 78px; /* Sesuaikan dengan tinggi header */
+    right: 220px;
+}
+
+.tambah-btn:hover {
+    background-color: #45a049;
+}
+
+.kembali-btn {
+    text-decoration: underline;
+    font-family: "Inter", sans-serif;
+    color: #000;
+    font-size: 20px;
+    font-weight: 600;
+    background: none;
+    cursor: pointer;
+    position: absolute;
+    /* top: 32%; */
+    left: 17px;
+}
+
+.search-bar-container {
+    width: 250px;
+    display: flex;
+    align-items: end;
+}
+
+.searchbar{
+    width: 200px;
+    height: 33px;
+    display: flex;
+    background-color: #ddd;
+    align-items: start;
+    margin-right: 25px;
+    margin-bottom: 5px;
+    padding-left: 8px;
+    font-size: 16px;
+    border-radius: 4px;
+    border: none;
+    font-family: 'Inter', sans-serif;
+    position: absolute;
+    top: 78px;
+    right: -20px;
+}
+
+input[type="searchbar"],
+input[placeholder="Cari kecamatan..."] {
+    font-family: "Inter", sans-serif; /* Gunakan font yang sama dengan navbar */
+    font-weight: 400;
+}
+
+
+.edit-btn, .delete-btn {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.edit-btn {
+    background-color: #FFA500;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #FF8C00;
+}
+
+.delete-btn {
+    background-color: #FF0000;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #CC0000;
+}
+
+.error {
+    color: red;
+    font-size: 0.9em;
+    margin-top: 5px;
+    text-align: center;
+}
+
+.success {
+    color: green;
+    font-size: 0.9em;
+    margin-top: 5px;
+    text-align: center;
+}
+
+.kembali-isi {
+    text-decoration: underline;
+    color: #000;
+    font-size: 20px; /* Sesuaikan dengan ukuran teks pada gambar */
+    font-weight: 600; /* Untuk menonjolkan teks seperti pada gambar */
+    background: none; /* Menghapus background */
+    cursor: pointer;
+    position: absolute;
+    left: 50px;
+}
+
+.kembali-isi a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.kembali-isi a:hover {
+    text-decoration: underline;
+}
+
+.judul {
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 0;
+    margin-top: 0;
+    margin-left: 200px;
+    width: 100%;
+}
+
+.judultambah{
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 0;
+    margin-top: 0;
+    width: 100%;
+}
+
+.header-actions {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
